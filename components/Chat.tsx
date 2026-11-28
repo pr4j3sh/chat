@@ -296,6 +296,17 @@ export function Chat() {
           ·
         </span>
         <a
+          href="https://chatw4j3.vercel.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group transition-colors duration-200 hover:text-zinc-200"
+        >
+          chat <ArrowUpRight aria-hidden="true" size={12} strokeWidth={2} className="inline-block transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+        </a>
+        <span aria-hidden="true" className="text-zinc-800">
+          ·
+        </span>
+        <a
           href="https://pr4j3sh.github.io/pr4j3sh/"
           target="_blank"
           rel="noopener noreferrer"
